@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nailed It AI Estimator | Instant Project Cost Estimates</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>🔨 Nailed It AI Estimator</h1>
+      <p>Instant, professional cost estimates for decks, remodels, and home projects. Close more jobs faster.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="estimator">
+      <h2>Get Your Estimate</h2>
+      <form id="estimateForm">
+        <div class="form-group">
+          <label for="projectType">Project Type</label>
+          <select id="projectType" required>
+            <option value="">Select type...</option>
+            <option value="deck">Deck / Patio</option>
+            <option value="kitchen">Kitchen Remodel</option>
+            <option value="bathroom">Bathroom Remodel</option>
+            <option value="roofing">Roofing</option>
+            <option value="flooring">Flooring</option>
+            <option value="painting">Painting</option>
+            <option value="general">General Home Improvement</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="size">Size (sq ft or linear ft)</label>
+          <input type="number" id="size" min="10" placeholder="e.g. 200" required>
+        </div>
+
+        <div class="form-group">
+          <label for="location">ZIP Code / City (for regional pricing)</label>
+          <input type="text" id="location" placeholder="e.g. 90210 or Austin, TX" required>
+        </div>
+
+        <div class="form-group">
+          <label for="quality">Material Quality</label>
+          <select id="quality">
+            <option value="standard">Standard</option>
+            <option value="premium">Premium</option>
+            <option value="luxury">Luxury</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="description">Project Description (optional, for better AI proposal)</label>
+          <textarea id="description" rows="3" placeholder="e.g. 12x16 composite deck with railing and stairs, attached to house"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Generate AI Estimate</button>
+      </form>
+
+      <div id="results" class="results hidden">
+        <h3>Your Estimate</h3>
+        <div id="estimateOutput"></div>
+        <div id="proposal" class="proposal"></div>
+        <button id="printBtn" class="btn-secondary">Print / Save PDF</button>
+      </div>
+    </section>
+
+    <aside class="info">
+      <h3>How it works</h3>
+      <ul>
+        <li>Enter project details</li>
+        <li>AI calculates materials + labor with regional adjustments</li>
+        <li>Get low / mid / high ranges + professional proposal text</li>
+        <li>Send to clients same day and close more deals</li>
+      </ul>
+      <p class="note">Estimates are starting points. Always verify with local costs and site visit.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Nailed It Tool Factory • Day 1 • Built for revenue-generating contractors</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
